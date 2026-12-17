@@ -4,7 +4,7 @@ provider "aws" {
 locals {
   name        = "example"
   environment = "dev"
-  region      = "us-east-1"
+  region      = "ca-central-1"
 }
 data "aws_caller_identity" "current" {}
 
